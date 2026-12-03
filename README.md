@@ -7,6 +7,9 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2503.17076-b31b1b.svg)](https://arxiv.org/abs/2503.17076)
 [![Paper](https://img.shields.io/badge/ICLR-2025-blue)](https://openreview.net/forum?id=RDVrlWAb7K) <img src="statics/its_just_a_frog_cie.png" alt="drawing" width="25"/>
 
+> [!IMPORTANT]
+> **A newer version is available: [BIGFix](https://github.com/valeoai/BigFix)**, a token-fixing / self-correction training recipe (arXiv). Feel free to have a look!
+
 Official PyTorch implementation of the paper:  
 [**Halton Scheduler for Masked Generative Image Transformer**](https://arxiv.org/abs/2503.17076)  
 *Victor Besnier, Mickael Chen, David Hurych, Eduardo Valle, Matthieu Cord*  
@@ -220,14 +223,33 @@ The pretrained VQGAN ImageNet (f=16/8, 16384 codebook) is from the [LlamaGen off
 ## 📖 Citation
 If you find our work useful, please cite us and add a star ⭐ to the repository :) 
 
+The Halton Scheduling (ICLR2025): the decoding schedule used at inference time:
 ```
-@inproceedings{
-besnier2025halton,
-title={Halton Scheduler for Masked Generative Image Transformer},
-author={Victor Besnier and Mickael Chen and David Hurych and Eduardo Valle and Matthieu Cord},
-booktitle={The Thirteenth International Conference on Learning Representations},
-year={2025},
-url={https://openreview.net/forum?id=RDVrlWAb7K}
+@inproceedings{besnier2025iclr,
+  title={Halton Scheduler for Masked Generative Image Transformer},
+  author={Victor Besnier, Mickael Chen, David Hurych, Eduardo Valle, Matthieu Cord},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2025}
+}
+```
+
+BIGFix: the token-fixing / self-correction training recipe (ArXiv) available [here](https://github.com/valeoai/BigFix):
+```
+@article{besnier2025bigfix,
+  title={BIGFix: Bidirectional Image Generation with Token Fixing},
+  author={Besnier, Victor and Hurych, David and Bursuc, Andrei and Valle, Eduardo},
+  journal={arXiv preprint arXiv:2510.12231},
+  year={2025}
+}
+```
+
+Or simply the code repository for reproduction of MaskGIT (ArXiv):
+```
+@article{besnier2023pytorch,
+  title={A pytorch reproduction of masked generative image transformer},
+  author={Besnier, Victor and Chen, Mickael},
+  journal={arXiv preprint arXiv:2310.14400},
+  year={2023}
 }
 ```
 
